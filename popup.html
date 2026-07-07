@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Edge Tab Keeper</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-head">
+        <div class="system-line">
+          <span>SESSION SNAPSHOT</span>
+          <span>LOCAL / MV3</span>
+        </div>
+        <div class="title-row">
+          <div class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-name">Edge Tab Keeper</span>
+          </div>
+          <button id="manageBtn" class="ghost-button" type="button" title="打开管理页">管理</button>
+        </div>
+
+        <label class="name-label" for="collectionName">集合名称</label>
+        <input id="collectionName" class="name-input" type="text" autocomplete="off">
+        <button id="saveBtn" class="save-button" type="button">保存当前窗口</button>
+        <p id="statusText" class="status-text">读取当前标签页中...</p>
+      </header>
+
+      <section class="quick-section">
+        <div class="section-title"><span></span>快速恢复</div>
+        <div id="collectionList" class="collection-list"></div>
+        <button id="moreBtn" class="more-button" type="button">搜索更多 / 完整管理</button>
+      </section>
+    </main>
+
+    <template id="collectionTemplate">
+      <article class="collection-card">
+        <div class="collection-main">
+          <div>
+            <h2 class="collection-name"></h2>
+            <p class="collection-meta"></p>
+          </div>
+          <button class="restore-button" type="button">恢复</button>
+        </div>
+        <div class="domain-row"></div>
+      </article>
+    </template>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

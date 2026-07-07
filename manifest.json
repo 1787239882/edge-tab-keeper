@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Edge Tab Keeper",
+  "description": "在 Microsoft Edge 中保存当前窗口的所有标签页，并按多组集合一键恢复。",
+  "version": "0.1.0",
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png"
+    },
+    "default_title": "Edge Tab Keeper",
+    "default_popup": "popup.html"
+  },
+  "options_page": "manage.html",
+  "permissions": ["tabs", "storage"],
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

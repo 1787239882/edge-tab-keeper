@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+.superpowers/
+docs/superpowers/
+tmp-*.png
+npm-debug.log*

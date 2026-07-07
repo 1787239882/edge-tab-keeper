@@ -1,0 +1,10 @@
+{
+  "name": "edge-tab-keeper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check src/tabStore.js && node --check src/chromeAdapter.js && node --check popup.js && node --check manage.js"
+  }
+}

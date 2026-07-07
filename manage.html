@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Edge Tab Keeper 管理</title>
+    <link rel="stylesheet" href="manage.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">E</span><span class="brand-name">Edge Tab Keeper</span></div>
+        <div class="sidebar-status">
+          <span>SYNC OFFLINE</span>
+          <strong>LOCAL VAULT</strong>
+        </div>
+        <nav>
+          <button class="nav-item active" type="button">全部集合</button>
+          <button id="exportBtn" class="nav-item" type="button">导出 JSON</button>
+          <label class="nav-item import-label" for="importFile">导入 JSON</label>
+          <input id="importFile" type="file" accept="application/json,.json">
+        </nav>
+      </aside>
+
+      <section class="content">
+        <header class="content-head">
+          <div>
+            <div class="eyebrow">Cyber session archive</div>
+            <h1>标签页集合</h1>
+            <p id="summaryText">读取中...</p>
+          </div>
+          <button id="saveCurrentBtn" class="primary-button" type="button">保存当前窗口</button>
+        </header>
+
+        <div class="toolbar">
+          <input id="searchInput" class="search-input" type="search" placeholder="搜索集合名称、网址、域名">
+        </div>
+
+        <div id="collectionGrid" class="collection-grid"></div>
+      </section>
+    </main>
+
+    <template id="manageCardTemplate">
+      <article class="manage-card">
+        <div class="card-head">
+          <input class="card-name" type="text">
+          <div class="card-meta"></div>
+        </div>
+        <div class="domain-row"></div>
+        <ul class="tab-preview"></ul>
+        <div class="card-actions">
+          <button class="restore-current" type="button">追加到当前窗口</button>
+          <button class="restore-new" type="button">新窗口恢复</button>
+          <button class="delete-button" type="button">删除</button>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="manage.js"></script>
+  </body>
+</html>
